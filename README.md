@@ -34,11 +34,13 @@ The budget is 3 rounds and 6 consults, with no token limit.
 ## Install
 
 ```sh
-opfold bundle add <folder of this bundle> --dry-run
-opfold bundle add <folder of this bundle>
+opfold bundle add git@github.com:Veams/opfold-bundle-insights-team.git --ref v1.0.0 --dry-run yes
+opfold bundle add git@github.com:Veams/opfold-bundle-insights-team.git --ref v1.0.0
 ```
 
-The first command shows each resource and each conflict. The second command installs.
+The first command shows each resource and each conflict. The second command installs. A local folder of this bundle works as the source too.
+
+Warning: `--dry-run` needs the value `yes`. Without the value, the command installs.
 
 ## Requirements
 
