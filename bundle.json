@@ -1,0 +1,14 @@
+{
+  "id": "insights-team",
+  "version": "1.0.0",
+  "kind": "pack",
+  "name": {
+    "en": "Insights team",
+    "de": "Insights-Team"
+  },
+  "description": {
+    "en": "A team for data analysis, model training, and text editing: the personas Data Analyst, ML Training Expert, and Content Editor, four skills with reference files, and the team Insights.",
+    "de": "Ein Team für Datenanalyse, Modelltraining und Textredaktion: die Personas Data Analyst, ML Training Expert und Content Editor, vier Skills mit Referenzdateien und das Team Insights."
+  },
+  "languages": ["en", "de"]
+}

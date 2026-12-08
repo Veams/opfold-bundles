@@ -1,0 +1,33 @@
+name: Insights
+lead: architect
+scout: scout
+budget:
+  maxRounds: 3
+  maxTokens: 0
+  maxConsults: 6
+members:
+  - id: architect
+    persona: Principal Architect
+    agent: claude
+    model: opus
+    effort: xhigh
+  - id: scout
+    persona: ""
+    agent: claude
+    model: sonnet
+    effort: high
+  - id: data-analyst
+    persona: Data Analyst
+    agent: claude
+    model: sonnet
+    effort: high
+  - id: ml-trainer
+    persona: ML Training Expert
+    agent: codex
+    model: gpt-6.1-sol
+    effort: high
+  - id: content-editor
+    persona: Content Editor
+    agent: claude
+    model: sonnet
+    effort: medium
