@@ -33,19 +33,18 @@ The budget is 3 rounds and 6 consults, with no token limit.
 
 ## Install
 
-This bundle is the folder `insights-team/` of the repository `Veams/opfold-bundles`. Clone the repository. Then use this folder as the source:
+This bundle is the folder `insights-team/` of the repository `Veams/opfold-bundles`. The tag `insights-team/v1.0.0` marks the version 1.0.0.
 
 ```sh
-git clone git@github.com:Veams/opfold-bundles.git
-opfold bundle add opfold-bundles/insights-team --dry-run yes
-opfold bundle add opfold-bundles/insights-team
+opfold bundle add 'git@github.com:Veams/opfold-bundles.git//insights-team#insights-team/v1.0.0' --dry-run yes
+opfold bundle add 'git@github.com:Veams/opfold-bundles.git//insights-team#insights-team/v1.0.0'
 ```
 
-The first `bundle add` command shows each resource and each conflict. The second `bundle add` command installs.
+The first command shows each resource and each conflict. The second command installs.
 
 Warning: `--dry-run` needs the value `yes`. Without the value, the command installs.
 
-Note: a git address as the source does not work for this bundle. Opfold uses the root of a git repository as the bundle folder, and the root of this repository holds no `bundle.json`.
+The form `//<folder>` needs an Opfold version with the pull request Veams/opfold#119. For an older version, clone the repository and use the folder as the source: `opfold bundle add opfold-bundles/insights-team`.
 
 ## Requirements
 
